@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Downloaded datasets (auto-fetched by tf.keras.datasets.mnist)
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
